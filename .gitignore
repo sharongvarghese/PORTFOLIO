@@ -1,0 +1,33 @@
+# ========================
+# Django / Python
+# ========================
+backend/.venv/
+backend/__pycache__/
+backend/db.sqlite3
+*.py[cod]
+
+# ========================
+# React / Node
+# ========================
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.log
+*.local
+
+# ========================
+# Environment Variables
+# ========================
+.env
+
+# ========================
+# Editor
+# ========================
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# ========================
+# macOS
+# ========================
+.DS_Store
